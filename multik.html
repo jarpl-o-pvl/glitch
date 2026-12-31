@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080,height=1920">
+<title>Двойник — Пропуск</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#05070d;font-family:Arial,sans-serif;color:#e8e8e8}
+.stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+.scene{position:absolute;inset:0;opacity:0;animation:scene 75s linear infinite}
+@keyframes scene{0%{opacity:0}100%{opacity:0}}
+.bg{position:absolute;inset:0;background:linear-gradient(180deg,#0a1020,#05070d)}
+.rain{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(100deg,transparent 0 18px,rgba(180,200,255,.08) 18px 19px);animation:rain 1.2s linear infinite}
+@keyframes rain{from{transform:translateY(-40px)}to{transform:translateY(40px)}}
+.light{position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(255,230,150,.18),transparent 70%);animation:flicker 2.4s infinite}
+@keyframes flicker{0%,100%{opacity:.7}50%{opacity:.25}}
+.char{position:absolute;bottom:520px;left:50%;transform:translateX(-50%);width:260px;height:520px}
+.head{width:120px;height:120px;border-radius:50%;background:#c9b7a3;margin:0 auto;position:relative}
+.body{width:150px;height:260px;background:#2b3a55;margin:10px auto;border-radius:24px}
+.legs{display:flex;justify-content:center;gap:24px}
+.leg{width:42px;height:150px;background:#1a2233;border-radius:12px}
+.eye{position:absolute;width:14px;height:14px;border-radius:50%;background:#111;top:46px}
+.eye.l{left:34px}.eye.r{right:34px}
+.mouth{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);width:40px;height:6px;background:#7a4a4a;border-radius:3px}
+.door{position:absolute;right:120px;bottom:420px;width:220px;height:420px;background:#3a2a1a;border:6px solid #6b4f2a;border-radius:8px}
+.table{position:absolute;left:120px;bottom:470px;width:360px;height:30px;background:#4a3a2a;border-radius:6px}
+.cup{position:absolute;left:250px;bottom:500px;width:54px;height:64px;background:#8a3a3a;border-radius:8px 8px 12px 12px}
+.note{position:absolute;left:50%;top:420px;transform:translateX(-50%);width:520px;padding:24px;background:#f2e7c9;color:#111;font-size:42px;font-weight:bold;text-align:center;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.sub{position:absolute;left:60px;right:60px;bottom:180px;text-align:center;font-size:58px;font-weight:800;line-height:1.15;text-shadow:0 4px 12px #000}
+.kw{color:#ffcc66}
+.scene1{animation-delay:0s}.scene2{animation-delay:6s}.scene3{animation-delay:12s}.scene4{animation-delay:18s}.scene5{animation-delay:24s}.scene6{animation-delay:30s}.scene7{animation-delay:36s}.scene8{animation-delay:42s}.scene9{animation-delay:48s}.scene10{animation-delay:54s}.scene11{animation-delay:60s}.scene12{animation-delay:66s}
+.scene{animation-duration:6s;animation-fill-mode:both}
+@keyframes show{0%{opacity:0;transform:scale(1.02)}8%{opacity:1;transform:scale(1)}88%{opacity:1}100%{opacity:0}}
+.scene{animation-name:show}
+</style>
+</head>
+<body>
+<div class="stage">
+<div class="bg"></div><div class="rain"></div><div class="light" style="left:120px;top:260px"></div>
+
+<div class="scene scene1">
+  <div class="table"></div><div class="cup"></div>
+  <div class="char"><div class="head"><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div></div><div class="body"></div><div class="legs"><div class="leg"></div><div class="leg"></div></div></div>
+  <div class="sub">На работе меня уже ждали. <span class="kw">Я сам.</span></div>
+</div>
+
+<div class="scene scene2">
+  <div class="table"></div><div class="cup"></div>
+  <div class="char"><div class="head"><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div></div><div class="body"></div><div class="legs"><div class="leg"></div><div class="leg"></div></div></div>
+  <div class="sub">На столе — <span class="kw">чужая кружка.</span> Я её не ставил.</div>
+</div>
+
+<div class="scene scene3">
+  <div class="char" style="left:30%"><div class="head"><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div></div><div class="body"></div><div class="legs"><div class="leg"></div><div class="leg"></div></div></div>
+  <div class="char" style="left:70%"><div class="head"><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div></div><div class="body" style="background:#4a5a35"></div><div class="legs"><div class="leg"></div><div class="leg"></div></div></div>
+  <div class="sub">Начальник хвалит за <span class="kw">отчёт,</span> которого я не писал.</div>
+</div>
+
+<div class="scene scene4">
+  <div class="char"><div class="head"><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div></div><div class="body"></div><div class="legs"><div class="leg"></div><div class="leg"></div></div></div>
+  <div class="sub">Я никогда не <span class="kw">вру.</span> Значит, вру кто-то другой.</div>
+</div>
+
+<div class="scene scene5">
+  <div class="char" style="left:35%"><div class="head"><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div></div><div class="body"></div><div class="legs"><div class="leg"></div><div class="leg"></div></div></div>
+  <div class="char" style="left:65%;bottom:560px"><div class="head" style="width:90px;height:90px"><div class="eye l" style="width:10px;height:10px;top:34px;left:24px"></div><div class="eye r" style="width:10px;height:10px;top:34px;right:24px"></div><div class="mouth" style="width:28px;height:4px;bottom:20px"></div></div><div class="body" style="width:110px;height:180px;background:#5a4a6a"></div><div class="legs"><div class="leg" style="width:30px;height:110px"></div><div class="leg" style="width:30px;height:110px"></div></div></div>
+  <div class="sub">В пять сорок утра — лифт. Бабушка с первого этажа.</div>
+</div>
+
+<div class="scene scene6">
+  <div class="char" style="left:65%;bottom:560px"><div class="head" style="width:90px;height:90px"><div class="eye l" style="width:10px;height:10px;top:34px;left:24px"></div><div class="eye r" style="width:10px;height:10px;top:34px;right:24px"></div><div class="mouth" style="width:28px;height:4px;bottom:20px"></div></div><div class="body" style="width:110px;height:180px;background:#5a4a6a"></div><div class="legs"><div class="leg" style="width:30px;height:110px"></div><div class="leg" style="width:30px;height:110px"></div></div></div>
+  <div class="sub">Она смотрит на меня так, будто видит <span class="kw">двоих.</span></div>
+</div>
+
+<div class="scene scene7">
+  <div style="position:absolute;left:220px;bottom:520px;width:640px;height:120px;background:repeating-linear-gradient(90deg,#2a2a2a 0 80px,#1a1a1a 80px 160px);border-radius:12px"></div>
+  <div style="position:absolute;left:260px;bottom:560px;width:120px;height:40px;background:rgba(255,255,255,.12);border-radius:8px"></div>
+  <div style="position:absolute;left:420px;bottom:560px;width:120px;height:40px;background:rgba(255,255,255,.12);border-radius:8px"></div>
+  <div class="sub">Дома — <span class="kw">следы</span> моих ботинок. Там, где я не был.</div>
+</div>
+
+<div class="scene scene8">
+  <div class="char"><div class="head"><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div></div><div class="body"></div><div class="legs"><div class="leg"></div><div class="leg"></div></div></div>
+  <div style="position:absolute;right:260px;bottom:620px;width:24px;height:180px;background:#7a7a7a;border-radius:6px;transform:rotate(20deg)"></div>
+  <div class="sub"><span class="kw">Монтировка</span> в кармане. Я иду к той двери.</div>
+</div>
+
+<div class="scene scene9">
+  <div class="door"></div>
+  <div class="char" style="left:35%"><div class="head"><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div></div><div class="body"></div><div class="legs"><div class="leg"></div><div class="leg"></div></div></div>
+  <div class="char" style="left:72%;bottom:500px"><div class="head"><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div></div><div class="body" style="background:#5a2a2a"></div><div class="legs"><div class="leg"></div><div class="leg"></div></div></div>
+  <div class="sub">За дверью — я. Держит мои вещи.</div>
+</div>
+
+<div class="scene scene10">
+  <div class="char" style="left:72%;bottom:500px"><div class="head"><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div></div><div class="body" style="background:#5a2a2a"></div><div class="legs"><div class="leg"></div><div class="leg"></div></div></div>
+  <div class="sub">Он приходит домой. Как будто он — я.</div>
+</div>
+
+<div class="scene scene11">
+  <div class="char"><div class="head"><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div></div><div class="body"></div><div class="legs"><div class="leg"></div><div class="leg"></div></div></div>
+  <div class="sub">Но он <span class="kw">спас</span> меня от увольнения. Делал мою работу.</div>
+</div>
+
+<div class="scene scene12">
+  <div class="note">«теперь твоя очередь»</div>
+  <div class="sub">На столе записка: <span class="kw">твоя очередь.</span></div>
+</div>
+</div>
+</body>
+</html>

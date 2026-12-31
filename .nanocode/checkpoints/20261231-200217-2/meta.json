@@ -1,0 +1,11 @@
+{
+ "id": "20261231-200217-2",
+ "label": "Авто: перед изменениями задачи",
+ "created": 1798722137.1848533,
+ "created_at": "2026-12-31 20:02:17",
+ "auto": true,
+ "files": {
+  "calculator.py": false,
+  "test_calculator.py": false
+ }
+}

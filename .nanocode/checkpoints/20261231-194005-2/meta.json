@@ -1,0 +1,11 @@
+{
+ "id": "20261231-194005-2",
+ "label": "Авто: перед изменениями задачи",
+ "created": 1798720805.702887,
+ "created_at": "2026-12-31 19:40:05",
+ "auto": true,
+ "files": {
+  "index_test.txt": true,
+  "index_test.html": false
+ }
+}

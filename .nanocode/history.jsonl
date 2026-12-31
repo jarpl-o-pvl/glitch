@@ -1,21 +1,34 @@
-{"time": "2026-12-31 18:05:52", "task": "Найди причину ошибки и собери реальные данные (файлы, логи, трассировки) для задачи: В папке проекта лежит файл, найди все ошибки в нем, можешь использовать скиллы и субагенты", "steps": 8, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:06:22", "task": "В папке проекта лежит файл, найди все ошибки в нем, можешь использовать скиллы и субагенты", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:08:42", "task": "Расскажи понятнее", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:10:48", "task": "а так нормальный?", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:14:32", "task": "Найди причину ошибки и собери реальные данные (файлы, логи, трассировки) для задачи: теперь проверь второй файл index на ошибки", "steps": 15, "ok": false, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:19:52", "task": "удали 2 файла но оставь чекпоинт", "steps": 4, "ok": true, "files": ["index (58).html", "script2000 (5).py"], "created": [], "deleted": ["index (58).html", "script2000 (5).py"], "renamed": []}
-{"time": "2026-12-31 18:20:19", "task": "откати к контрольной точки", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:21:02", "task": "файлы не восстановились", "steps": 4, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:21:45", "task": "удали 2 файла", "steps": 6, "ok": true, "files": ["index (58).html", "script2000 (5).py"], "created": [], "deleted": ["index (58).html", "script2000 (5).py"], "renamed": []}
-{"time": "2026-12-31 18:22:17", "task": "откатись к последнему чекпоинту", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:22:38", "task": "последний", "steps": 5, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:23:08", "task": "откатись ты не сделал", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:23:24", "task": "182220", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:23:49", "task": "откатись к контрольной точки этой ты не откатился", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:28:27", "task": "Найди причину ошибки и собери реальные данные (файлы, логи, трассировки) для задачи: запусти index через playwright и посмотри ошибки", "steps": 13, "ok": true, "files": ["index.html"], "created": ["index.html"], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:28:35", "task": "запусти index через playwright и посмотри ошибки", "steps": 1, "ok": true, "files": ["index.html"], "created": ["index.html"], "deleted": [], "renamed": []}
-{"time": "2026-12-31 18:41:06", "task": "удали снова файл", "steps": 9, "ok": true, "files": ["index.html"], "created": [], "deleted": ["index.html"], "renamed": []}
-{"time": "2026-12-31 19:15:57", "task": "верни этот файл", "steps": 9, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 19:16:34", "task": "залей его на новый репозиторий glitch", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 19:16:52", "task": "продолжай", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
-{"time": "2026-12-31 19:17:19", "task": "ты останавливаешься, не имитируй что ты реально делаешь", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:26:59", "task": "удали все файлы в проекте но сделай контролюную точку", "steps": 9, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:28:19", "task": "теперь удали все файлы в проекте", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:29:03", "task": "скажи что за файлы лежат в репозитории glitch", "steps": 2, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:30:11", "task": "ок что лежит в репозитории testo на github", "steps": 4, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:30:53", "task": "что лежит в файле index.html в репозитории testo расскажи", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:34:53", "task": "пришли мне ее код сюда", "steps": 12, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:38:55", "task": "привет", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:39:30", "task": "привет", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:41:41", "task": "Изучи проект и собери реальные данные (структура, файлы, зависимости) для задачи: теперь проанализируй этот файл и найди главные ошибки, потом их исправь и покажи что именно ты исправил", "steps": 12, "ok": true, "files": ["index_test.html"], "created": [], "deleted": [], "renamed": ["index_test.txt → index_test.html"]}
+{"time": "2026-12-31 19:44:27", "task": "Найди причину ошибки и собери реальные данные (файлы, логи, трассировки) для задачи: теперь проанализируй этот файл и найди главные ошибки, потом их исправь и покажи что именно ты исправил", "steps": 12, "ok": true, "files": ["index_test.html"], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:44:43", "task": "теперь проанализируй этот файл и найди главные ошибки, потом их исправь и покажи что именно ты исправил", "steps": 1, "ok": true, "files": ["index_test.html"], "created": [], "deleted": [], "renamed": ["index_test.txt → index_test.html"]}
+{"time": "2026-12-31 19:51:58", "task": "сколько у тебя субагентов выведи их", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:57:17", "task": "создай в папке проекта файл stress_test.py который 1. генерирует 1000 случайных чисел 2. считает их сумму и среднее 3. выводит результат. Затем запусти его и покажи вывод", "steps": 5, "ok": true, "files": ["stress_test.py"], "created": ["stress_test.py"], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:58:02", "task": "теперь запусти этот файл и выведи мне его результаты", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 19:58:58", "task": "Запусти еще раз попробуй", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:04:05", "task": "Проверь тесты проекта и собери реальные данные о результате для задачи: Создай calculator.py (add, subtract, multiply, divide с защитой деления на ноль), test_calculator.py с assert, запусти тесты, найди в интернете отличине pytest от assert, запусти субагентов и выведи отчет", "steps": 16, "ok": false, "files": ["calculator.py", "test_calculator.py"], "created": ["calculator.py", "test_calculator.py"], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:04:14", "task": "Создай calculator.py (add, subtract, multiply, divide с защитой деления на ноль), test_calculator.py с assert, запусти тесты, найди в интернете отличине pytest от assert, запусти субагентов и выведи отчет", "steps": 1, "ok": true, "files": ["calculator.py", "test_calculator.py"], "created": ["calculator.py", "test_calculator.py"], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:07:36", "task": "Открой https://ozon.com и выведи что было на сайте, нажми на некоторые кнопки и сделай отчет", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:09:12", "task": "окей зайди на https://decopy.ai/ru/ai-detector понажимай на кнопки и выведи отчет", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:10:15", "task": "попробуй еще раз", "steps": 4, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:27:30", "task": "Изучи проект и собери реальные данные (структура, файлы, зависимости) для задачи: в папке лежит фото проанализируй его", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:27:38", "task": "в папке лежит фото проанализируй его", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:29:25", "task": "Изучи проект и собери реальные данные (структура, файлы, зависимости) для задачи: в папке лежит файл image100.png анализируй его и отправь мне отчет", "steps": 8, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:29:29", "task": "в папке лежит файл image100.png анализируй его и отправь мне отчет", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:30:12", "task": "давай", "steps": 4, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:31:01", "task": "да ты можешь сделать так открыть в браузере попробуй", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:33:15", "task": "Изучи проект и собери реальные данные (структура, файлы, зависимости) для задачи: попробуй зайти на бесплатные анализаторы фото в интернете и закинуть туда фото и потом мне отчетаться", "steps": 10, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:34:01", "task": "попробуй зайти на бесплатные анализаторы фото в интернете и закинуть туда фото и потом мне отчетаться", "steps": 3, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:37:00", "task": "Сделай мультфильм 3D по этому промпту, промпт в файле mult.txt", "steps": 1, "ok": false, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:37:49", "task": "Сделай мультфильм 2D по этому промпту, промпт в файле mult.txt", "steps": 4, "ok": true, "files": ["СЦЕНАРИЙ.md"], "created": ["СЦЕНАРИЙ.md"], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:42:31", "task": "создай теперь мультфильм multik.mp4 из html сделай его", "steps": 13, "ok": true, "files": ["multik.html"], "created": ["multik.html"], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:44:59", "task": "там ничего нет посмотри", "steps": 6, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 20:53:34", "task": "ghgg", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}
+{"time": "2026-12-31 21:26:46", "task": "привет", "steps": 1, "ok": true, "files": [], "created": [], "deleted": [], "renamed": []}

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NanoCode Market — магазин про NanoCode</title>
+  <meta name="description" content="NanoCode Market — большой сайт-магазин с товарами, корзиной, фильтрами и оформлением заказа."/>
+  <style>
+    :root{
+      --bg:#070A12;
+      --panel:#0C1222;
+      --panel2:#0F1930;
+      --text:#E9F1FF;
+      --muted:#A9B5D1;
+      --brand:#49D3FF;
+      --brand2:#7C5CFF;
+      --good:#3DFFB5;
+      --warn:#FFCD3D;
+      --bad:#FF4D6D;
+      --border:rgba(255,255,255,.10);
+      --shadow: 0 18px 60px rgba(0,0,0,.45);
+      --radius:18px;
+      --radius2:26px;
+      --ring: 0 0 0 4px rgba(73,211,255,.18);
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--font);
+      background:
+        radial-gradient(1200px 800px at 10% -10%, rgba(73,211,255,.28), transparent 60%),
+        radial-gradient(900px 700px at 90% 0%, rgba(124,92,255,.24), transparent 55%),
+        radial-gradient(700px 500px at 40% 110%, rgba(61,255,181,.12), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+    a{color:inherit}
+    .container{
+      width:min(1160px, calc(100% - 40px));
+      margin:0 auto;
+    }
+    header{
+      position:sticky;
+      top:0;
+      z-index:50;
+      background: linear-gradient(to bottom, rgba(7,10,18,.88), rgba(7,10,18,.55));
+      backdrop-filter: blur(12px);
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .topbar{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:14px 0;
+      gap:14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px; min-width:240px;
+    }
+    .logo{
+      width:40px; height:40px; border-radius:14px;
+      background:
+        radial-gradient(18px 18px at 30% 25%, rgba(255,255,255,.7), transparent 60%),
+        linear-gradient(135deg, rgba(73,211,255,1), rgba(124,92,255,1));
+      box-shadow: 0 10px 30px rgba(73,211,255,.18);
+      position:relative;
+      overflow:hidden;
+    }
+    .logo:after{
+      content:"";
+      position:absolute; inset:-40%;
+      background: conic-gradient(from 40deg, rgba(255,255,255,.0), rgba(255,255,255,.55), rgba(255,255,255,0));
+      transform: rotate(20deg);
+      animation: shine 6s linear infinite;
+      opacity:.35;
+    }
+    @keyframes shine{
+      0%{transform:translateX(-20%) rotate(20deg)}
+      100%{transform:translateX(20%) rotate(20deg)}
+    }
+    .brand h1{
+      font-size:14px; margin:0; letter-spacing:.2px;
+    }
+    .brand .sub{
+      font-size:12px; margin-top:2px; color:var(--muted);
+    }
+
+    nav{
+      display:flex; gap:10px; align-items:center; flex-wrap:wrap;
+      justify-content:center;
+    }
+    .navlink{
+      text-decoration:none;
+      padding:10px 12px;
+      border-radius:999px;
+      border:1px solid transparent;
+      color:var(--muted);
+      transition:.2s;
+      font-size:13px;
+    }
+    .navlink:hover{
+      border-color:rgba(255,255,255,.10);
+      color:var(--text);
+      background: rgba(255,255,255,.03);
+    }
+    .navlink.active{
+      color:var(--text);
+      background: linear-gradient(135deg, rgba(73,211,255,.15), rgba(124,92,255,.12));
+      border-color: rgba(73,211,255,.25);
+      box-shadow: 0 0 0 4px rgba(73,211,255,.08);
+    }
+
+    .actions{
+      display:flex; gap:10px; align-items:center; justify-content:flex-end;
+      min-width:240px;
+    }
+    .search{
+      display:flex; align-items:center; gap:10px;
+      background: rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.08);
+      padding:10px 12px;
+      border-radius:999px;
+      flex:1;
+      max-width:320px;
+    }
+    .search input{
+      width:100%;
+      border:none; outline:none; background:transparent;
+      color:var(--text);
+      font-size:13px;
+    }
+    .search input::placeholder{color:rgba(169,181,209,.75)}
+    .icon{
+      width:18px; height:18px; display:inline-block;
+    }
+    .btn{
+      border:none; cursor:pointer;
+      padding:11px 14px;
+      border-radius:12px;
+      color:var(--text);
+      background: rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.10);
+      transition:.2s;
+      font-weight:650;
+      font-size:13px;
+      display:inline-flex; align-items:center; gap:10px;
+      white-space:nowrap;
+    }
+    .btn:hover{transform:translateY(-1px); background: rgba(255,255,255,.08)}
+    .btn:active{transform:translateY(0); background: rgba(255,255,255,.04)}
+    .btn.active{background:linear-gradient(135deg,rgba(73,211,255,.25),rgba(124,92,255,.2));border-color:rgba(73,211,255,.35)}
+    .card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:8px}
+    .card strong{font-size:15px}
+    .card .price{color:var(--muted);font-size:13px}
+    .card .emoji{font-size:32px}
+    .hero h2{font-size:28px;margin:0 0 8px}
+    .hero p{margin:0;color:var(--muted);max-width:640px}
+    .filters{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+    #cart{position:fixed;right:20px;bottom:20px;background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:14px;min-width:220px;box-shadow:var(--shadow);z-index:60}
+    footer{padding:24px 0 40px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="topbar">
+        <div class="brand">
+          <div class="logo"></div>
+          <div>
+            <h1>NanoCode Market</h1>
+            <div class="sub">Магазин про NanoCode</div>
+          </div>
+        </div>
+        <nav>
+          <a href="#" class="navlink active">Главная</a>
+          <a href="#" class="navlink">Каталог</a>
+          <a href="#" class="navlink">Корзина</a>
+        </nav>
+        <div class="actions">
+          <div class="search">
+            <span class="icon">🔍</span>
+            <input type="text" placeholder="Поиск товаров..." />
+          </div>
+          <button class="btn">Войти</button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <main class="container" style="padding:28px 0 60px">
+    <section class="hero" style="padding:28px 0 18px">
+      <h2>NanoCode Market</h2>
+      <p>Большой магазин товаров про NanoCode: фильтры, корзина и оформление заказа.</p>
+    </section>
+
+    <section class="filters">
+      <button class="btn filter active" data-cat="all">Все</button>
+      <button class="btn filter" data-cat="kits">Наборы</button>
+      <button class="btn filter" data-cat="merch">Мерч</button>
+      <button class="btn filter" data-cat="books">Книги</button>
+    </section>
+
+    <section id="products" class="grid"></section>
+
+    <aside id="cart">
+      <strong>Корзина</strong>
+      <div id="cartItems" style="margin:8px 0;color:var(--muted);font-size:13px">Пусто</div>
+      <div style="display:flex;justify-content:space-between;margin-top:8px"><span>Итого</span><strong id="cartTotal">0 ₽</strong></div>
+      <button class="btn" id="checkout" style="width:100%;margin-top:10px">Оформить заказ</button>
+    </aside>
+  </main>
+
+  <footer class="container">
+    © 2026 NanoCode Market. Все права защищены.
+  </footer>
+
+  <script>
+    const products = [
+      {id:1,name:'NanoCode Starter Kit',cat:'kits',price:2990,img:'📦'},
+      {id:2,name:'NanoCode Pro Kit',cat:'kits',price:5990,img:'🧰'},
+      {id:3,name:'Футболка NanoCode',cat:'merch',price:1490,img:'👕'},
+      {id:4,name:'Кружка NanoCode',cat:'merch',price:790,img:'☕'},
+      {id:5,name:'Книга «NanoCode в деле»',cat:'books',price:1290,img:'📘'},
+      {id:6,name:'Стикерпак',cat:'merch',price:390,img:'✨'}
+    ];
+    const cart = {};
+    const grid = document.getElementById('products');
+    function render(list){
+      grid.innerHTML = '';
+      list.forEach(p=>{
+        const el = document.createElement('div');
+        el.className='card';
+        el.innerHTML = '<div class="emoji">'+p.img+'</div><strong>'+p.name+'</strong><span class="price">'+p.price+' ₽</span><button class="btn" data-id="'+p.id+'">В корзину</button>';
+        grid.appendChild(el);
+      });
+    }
+    render(products);
+    grid.addEventListener('click',e=>{
+      const b=e.target.closest('button[data-id]');
+      if(!b) return;
+      const id=+b.dataset.id;
+      cart[id]=(cart[id]||0)+1;
+      updateCart();
+    });
+    function updateCart(){
+      const items=document.getElementById('cartItems');
+      const total=document.getElementById('cartTotal');
+      const keys=Object.keys(cart);
+      if(!keys.length){items.textContent='Пусто';total.textContent='0 ₽';return;}
+      let sum=0,html='';
+      keys.forEach(k=>{const p=products.find(x=>x.id==k);sum+=p.price*cart[k];html+=p.name+' ×'+cart[k]+'<br>';});
+      items.innerHTML=html; total.textContent=sum+' ₽';
+    }
+    document.querySelectorAll('.filter').forEach(b=>{
+      b.addEventListener('click',()=>{
+        document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));
+        b.classList.add('active');
+        const c=b.dataset.cat;
+        render(c==='all'?products:products.filter(p=>p.cat===c));
+      });
+    });
+    document.getElementById('checkout').addEventListener('click',()=>{
+      if(!Object.keys(cart).length){alert('Корзина пуста');return;}
+      alert('Заказ оформлен!');
+      Object.keys(cart).forEach(k=>delete cart[k]);
+      updateCart();
+    });
+    const search=document.querySelector('.search input');
+    search.addEventListener('input',()=>{
+      const q=search.value.toLowerCase();
+      render(products.filter(p=>p.name.toLowerCase().includes(q)));
+    });
+  </script>
+</body>
+</html>
